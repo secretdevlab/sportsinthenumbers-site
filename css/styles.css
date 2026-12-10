@@ -547,12 +547,18 @@ h3 {
   .about-panel {
     padding: 1.5rem 1.6rem 1.6rem;
   }
+
+  .channel-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.1rem;
+  }
 }
 
-@media (min-width: 960px) {
+/* Four columns start once the content wrap is at its 1120px maximum, so each card stays wide enough for both buttons. */
+@media (min-width: 1200px) {
   .channel-list {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.1rem;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.9rem;
   }
 }
 
