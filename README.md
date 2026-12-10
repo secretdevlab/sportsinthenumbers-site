@@ -1,2 +1,27 @@
-# sportsinthenumbers-site
-Sports In The Numbers hub site (sportsinthenumbers.com)
+# Sports In The Numbers
+
+Static hub for [sportsinthenumbers.com](https://sportsinthenumbers.com). It introduces the network and links to each channel site:
+
+| Channel | Site | YouTube |
+| --- | --- | --- |
+| Hoops In the Numbers | https://nba.sportsinthenumbers.com | https://www.youtube.com/@hoopsinthenumbers |
+| Football In the Numbers | https://nfl.sportsinthenumbers.com | https://www.youtube.com/channel/UCsG7OrMPR17yAfk06vEJjUg |
+| Soccer In The Numbers | https://soccer.sportsinthenumbers.com | https://www.youtube.com/channel/UC2pdjD7HDV27K5sRl4hFGRA |
+
+The page is plain HTML and CSS. No analytics.
+
+## Preview
+
+```bash
+python3 -m http.server 8080
+```
+
+Open `http://127.0.0.1:8080/`.
+
+## Deploy
+
+GitHub Actions (`.github/workflows/pages.yml`) publishes the site to GitHub Pages on every push to `main`. In the repo settings, set Pages → Build and deployment → Source to **GitHub Actions**.
+
+`CNAME` is `sportsinthenumbers.com`. Point the apex DNS at GitHub Pages.
+
+Headings use [Montserrat](https://github.com/JulietaUla/Montserrat), licensed under the SIL Open Font License. See `assets/fonts/OFL.txt`.
