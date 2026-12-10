@@ -551,8 +551,8 @@ h3 {
 
 @media (min-width: 960px) {
   .channel-list {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.1rem;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.9rem;
   }
 }
 
