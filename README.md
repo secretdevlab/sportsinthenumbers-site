@@ -8,6 +8,7 @@ Static hub for [sportsinthenumbers.com](https://sportsinthenumbers.com). It intr
 | Football In the Numbers | https://nfl.sportsinthenumbers.com | https://www.youtube.com/channel/UCsG7OrMPR17yAfk06vEJjUg |
 | Soccer In The Numbers | https://soccer.sportsinthenumbers.com | https://www.youtube.com/channel/UC2pdjD7HDV27K5sRl4hFGRA |
 | Golf In The Numbers | https://golf.sportsinthenumbers.com | (not yet created; add the link on the Golf card in `index.html`) |
+| Baseball In The Numbers | https://baseball.sportsinthenumbers.com | (not yet created; add the link on the Baseball card in `index.html`) |
 
 The page is plain HTML and CSS. No analytics.
 
